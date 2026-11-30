@@ -1,4 +1,4 @@
-import { Activity, Cloud, Container, GitBranch, Workflow, type LucideIcon } from "lucide-react";
+import { Activity, Cloud, Code, Container, GitBranch, Workflow, type LucideIcon } from "lucide-react";
 import { portfolio, type SkillIcon } from "@/data/portfolio";
 import Section from "./Section";
 
@@ -8,6 +8,7 @@ const icons: Record<SkillIcon, LucideIcon> = {
   cloud: Cloud,
   activity: Activity,
   git: GitBranch,
+  code: Code,
 };
 
 export default function Skills() {

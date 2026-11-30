@@ -4,7 +4,7 @@
  * Anything marked "EDIT" is an example/placeholder, not a verified claim.
  */
 
-export type SkillIcon = "container" | "workflow" | "cloud" | "activity" | "git";
+export type SkillIcon = "container" | "workflow" | "cloud" | "activity" | "git" | "code";
 
 export interface SkillCategory {
   title: string;
@@ -75,10 +75,10 @@ export const portfolio: Portfolio = {
   },
 
   // EDIT: add your real address, e.g. "you@example.com". This enables the copy-email button.
-  email: "",
+  email: "bunho0303@gmail.com",
   // EDIT: replace "your-username" with your real handles.
-  githubUrl: "https://github.com/your-username",
-  linkedinUrl: "https://www.linkedin.com/in/your-username",
+  githubUrl: "https://github.com/bunhorcode",
+  linkedinUrl: "https://www.linkedin.com/in/deb-bunhor-05440322a/",
 
   // EDIT: set show to false to hide the availability badge.
   availability: { show: true, label: "Open to new opportunities" },
@@ -87,9 +87,10 @@ export const portfolio: Portfolio = {
   skills: [
     { title: "Containers & Orchestration", icon: "container", skills: ["Docker", "Kubernetes", "Helm"] },
     { title: "CI/CD & Automation", icon: "workflow", skills: ["GitHub Actions", "Jenkins", "GitLab CI/CD"] },
-    { title: "Cloud & Infrastructure", icon: "cloud", skills: ["AWS", "Linux", "Nginx", "Terraform"] },
+    { title: "Cloud & Infrastructure", icon: "cloud", skills: ["AWS", "Linux", "Nginx", "Terraform", "Vagrant"] },
     { title: "Monitoring & Observability", icon: "activity", skills: ["Prometheus", "Grafana", "Loki"] },
-    { title: "Version Control & Tools", icon: "git", skills: ["Git", "GitHub", "Bash", "YAML"] },
+    { title: "Version Control & Tools", icon: "git", skills: ["Git", "GitHub", "GitLab", "Source Tree", "Bash", "YAML"] },
+    { title: "Programming & Scripting", icon: "code", skills: ["Python", "JavaScript", "Java", "Spring Boot","Bash Scripting", "ZK Framework"] },
   ],
 
   // EDIT: example projects. Replace repo URLs with your real repositories.
