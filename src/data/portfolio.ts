@@ -28,6 +28,16 @@ export interface Service {
   points: string[];
 }
 
+export interface Certificate {
+  name: string;
+  issuer: string;
+  issued: string;
+  image: string;
+  file: string;
+  credentialUrl?: string;
+  isSample?: boolean;
+}
+
 export interface Portfolio {
   name: string;
   profileImage: string;
@@ -44,6 +54,7 @@ export interface Portfolio {
   skills: SkillCategory[];
   projects: Project[];
   services: Service[];
+  certificates: Certificate[];
   contactHeading: string;
   contactText: string;
 }
@@ -148,6 +159,18 @@ export const portfolio: Portfolio = {
       title: "Monitoring & System Reliability",
       description: "Know what is happening in a system before users do.",
       points: ["Metrics and dashboards with Prometheus and Grafana", "Log aggregation with Loki"],
+    },
+  ],
+
+  // EDIT: replace this clearly marked preview with your real certificates.
+  certificates: [
+    {
+      name: "Certificate showcase preview",
+      issuer: "Portfolio design sample",
+      issued: "Illustrative placeholder",
+      image: "/certificates/sample-certificate.svg",
+      file: "/certificates/sample-certificate.svg",
+      isSample: true,
     },
   ],
 

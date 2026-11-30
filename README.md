@@ -3,7 +3,7 @@
 A small, static, dark-by-default portfolio built with Next.js (App Router), TypeScript, and Tailwind CSS. It exports to plain HTML/CSS/JS and is served by Nginx from a multi-stage Docker image. No backend, database, API routes, or auth.
 
 ## Features
-- Sections: Home, About, Skills, Projects, Experience ("What I do"), Contact, Footer
+- Sections: Home, About, Skills, Projects, Experience ("What I do"), Certificates, Contact, Footer
 - Dark theme by default with a light/dark toggle (saved in `localStorage`, no flash on load)
 - All content lives in one file: `src/data/portfolio.ts`
 - Responsive nav with mobile menu, scroll-to-top button, skip link, visible focus states
@@ -23,12 +23,13 @@ npm run dev        # http://localhost:3000
 ```
 
 ## Customize
-Edit **`src/data/portfolio.ts`**: name, title, intro, about text, skills, projects, availability badge, `email`, `githubUrl`, `linkedinUrl`.
+Edit **`src/data/portfolio.ts`**: name, title, intro, about text, skills, projects, certificates, availability badge, `email`, `githubUrl`, `linkedinUrl`.
 
 - Replace every `your-username` placeholder.
 - Leave `email` as `""` until you want to publish one. Setting it enables the mailto and copy buttons.
 - The home hero uses `public/images/profile-deb-bunhor.jpg`, configured as `profileImage: "/images/profile-deb-bunhor.jpg"` in `src/data/portfolio.ts`. To change it, add another image under `public/images/` and update `profileImage` to its URL path (omit `public/`). The circular frame crops the image; an empty path shows initials instead.
 - Set a project's `repo` to `""` to hide its link; add `demo` for a live-demo link.
+- Replace the clearly labeled sample entry in `certificates` with your real certificate details. Put its preview image and certificate file (PDF or image) in `public/certificates/`, then set `image` and `file` to their paths (for example, `/certificates/cloud-cert.png` and `/certificates/cloud-cert.pdf`). Add `credentialUrl` if the issuer provides a verification page. Remove `isSample` for real credentials.
 - Skills, projects, and services are examples, not verified claims. Edit or delete anything that doesn't apply.
 - Change the favicon in `src/app/icon.svg`. Put images in `public/images/`.
 
@@ -72,7 +73,7 @@ _Add screenshots here, for example `docs/screenshot-dark.png` and `docs/screensh
 ├── public/images/
 ├── src/
 │   ├── app/{layout.tsx,page.tsx,not-found.tsx,globals.css,icon.svg}
-│   ├── components/{Navbar,Hero,About,Skills,Projects,Experience,Contact,Footer,Section,ThemeToggle,ScrollTop,CopyEmail,Icons}.tsx
+│   ├── components/{Navbar,Hero,About,Skills,Projects,Experience,Certificates,Contact,Footer,Section,ThemeToggle,ScrollTop,CopyEmail,Icons}.tsx
 │   └── data/portfolio.ts
 ├── Dockerfile  .dockerignore  nginx.conf  security-headers.inc
 ├── next.config.ts  eslint.config.mjs  postcss.config.mjs  tsconfig.json
