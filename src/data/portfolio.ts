@@ -48,8 +48,15 @@ export interface Portfolio {
   about: { paragraphs: string[]; focus: string[] };
   /** Use "" until you want to publish an email address. */
   email: string;
+  phone: string;
   githubUrl: string;
   linkedinUrl: string;
+  facebookUrl: string;
+  tiktokUrl: string;
+  instagramUrl: string;
+  telegramUrl: string;
+  twitterUrl: string;
+  youtubeUrl: string;
   availability: { show: boolean; label: string };
   skills: SkillCategory[];
   projects: Project[];
@@ -87,9 +94,16 @@ export const portfolio: Portfolio = {
 
   // EDIT: add your real address, e.g. "you@example.com". This enables the copy-email button.
   email: "bunho0303@gmail.com",
+  phone: "+855 15620285",
   // EDIT: replace "your-username" with your real handles.
   githubUrl: "https://github.com/bunhorcode",
   linkedinUrl: "https://www.linkedin.com/in/deb-bunhor-05440322a/",
+  facebookUrl: "",
+  tiktokUrl: "",
+  instagramUrl: "",
+  telegramUrl: "",
+  twitterUrl: "",
+  youtubeUrl: "",
 
   // EDIT: set show to false to hide the availability badge.
   availability: { show: true, label: "Open to new opportunities" },

@@ -1,6 +1,10 @@
 import Image from "next/image";
 import { portfolio } from "@/data/portfolio";
-import { GitHubIcon, LinkedInIcon } from "./Icons";
+import {
+  FacebookIcon,
+  GitHubIcon,
+  LinkedInIcon,
+} from "./Icons";
 
 export default function Hero() {
   const { availability } = portfolio;
@@ -64,6 +68,25 @@ export default function Hero() {
             >
               <LinkedInIcon width={22} height={22} />
             </a>
+            {portfolio.facebookUrl ? (
+              <a
+                href={portfolio.facebookUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook profile"
+                className="rounded-md p-2 text-muted transition-colors hover:text-fg"
+              >
+                <FacebookIcon width={22} height={22} />
+              </a>
+            ) : (
+              <span
+                title="Facebook profile URL not configured"
+                aria-label="Facebook profile URL not configured"
+                className="cursor-not-allowed rounded-md p-2 text-muted opacity-40"
+              >
+                <FacebookIcon width={22} height={22} />
+              </span>
+            )}
           </div>
         </div>
 

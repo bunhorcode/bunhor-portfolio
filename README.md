@@ -41,7 +41,9 @@ Docker use it. The development server runs at <http://localhost:3000>.
 
 Edit **`src/data/portfolio.ts`** to customize your name, title, intro, About
 text, skills, projects, certificates, availability badge, `email`, `githubUrl`,
-and `linkedinUrl`.
+`phone`, `linkedinUrl`, `facebookUrl`, `tiktokUrl`, `instagramUrl`,
+`telegramUrl`, `twitterUrl`, and `youtubeUrl`. The home-page social icons are
+shown when their URLs are empty but become links once a profile URL is set.
 
 - Replace every `your-username` placeholder.
 - Leave `email` as `""` until you want to publish an address. Setting it enables
